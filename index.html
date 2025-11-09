@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <ul class="nav">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="showcase.html">Showcase</a>
+        <a href="contact.html">Contact</a>
+    </ul>
+    <div class="content">
+        <div class="left">
+            <img src="./images/profilePhoto.jpg" alt="">
+            <h3>Bo-Wei Huang</h3>
+            <p><strong>Email</strong>: <a href="mailto:t113590023@ntut.org.tw">t113590023@ntut.org.tw</a></p>
+            <p><strong>Webside</strong>: <a href="www.google.com.tw">www.google.com.tw</a></p>
+        </div>
+        <div class="right">
+            <h2>Welcome to the Website of Bo-Wei Huang</h2>
+            <p>This is the homepage of my creative personal website. Explore the different sections to see my work.</p>
+            <h2>click the pillow links to the About page. (Image Maps)</h2>
+            <img src="./images/pillow.jpg" alt="pillow.jpg not found." usemap="#image-map">
+
+            <map name="image-map">
+                <area target="" alt="" title="" href="about.html" coords="92,73,125,66,154,90,154,125,133,149,93,149,69,137,67,112,74,93" shape="poly">
+            </map>
+        
+            <h2>Dream Scape (Canvas Bonus)</h2>
+            <canvas id="dreamCanvas" width="600" height="300"></canvas>
+
+            <script src="script.js"></script>
+
+        </div>
+    </div>
+</body>
+</html>
